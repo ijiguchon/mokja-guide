@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>목자를 위한 목장모임 인도 가이드 - 시애틀지구촌교회</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f5f3f0;
+        }
+        
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #1e7e34 0%, #28a745 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            box-shadow: inset 0 -10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .hero h1 {
+            font-size: 3.2em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+        }
+        
+        .hero .subtitle {
+            font-size: 1.5em;
+            opacity: 0.95;
+            margin-bottom: 15px;
+        }
+        
+        .hero .lock-notice {
+            display: inline-block;
+            background: rgba(255,215,0,0.2);
+            padding: 12px 30px;
+            border-radius: 50px;
+            margin-top: 20px;
+            border: 2px solid rgba(255,255,255,0.5);
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 80px 20px;
+        }
+        
+        .section-title {
+            font-size: 2.6em;
+            font-weight: 700;
+            color: #1e7e34;
+            margin-bottom: 40px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 25px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 5px;
+            background: linear-gradient(90deg, #28a745, #20c997);
+            border-radius: 3px;
+        }
+        
+        /* Key Principles */
+        .principles {
+            background: linear-gradient(135deg, #fff9f0 0%, #ffe8d6 100%);
+            border-top: 4px solid #ff8a3d;
+        }
+        
+        .principle-box {
+            background: white;
+            padding: 35px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            border-left: 8px solid #ff6b35;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 25px;
+        }
+        
+        .principle-box h3 {
+            color: #ff6b35;
+            font-size: 1.6em;
+            margin-bottom: 15px;
+        }
+        
+        .principle-box p {
+            font-size: 1.2em;
+            line-height: 2;
+            color: #555;
+        }
+        
+        .principle-box ul {
+            margin-top: 15px;
+            margin-left: 25px;
+        }
+        
+        .principle-box li {
+            font-size: 1.15em;
+            line-height: 1.9;
+            margin-bottom: 10px;
+            color: #555;
+        }
+        
+        /* 5W Guide */
+        .w-guide {
+            background: linear-gradient(135deg, #e8f5e9 0%, #f1f8f4 100%);
+        }
+        
+        .w-section {
+            background: white;
+            padding: 45px;
+            margin-bottom: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 40px;
+        }
+        
+        .w-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #28a745;
+        }
+        
+        .w-header .emoji {
+            font-size: 4em;
+        }
+        
+        .w-header .w-info h3 {
+            color: #1e7e34;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+        }
+        
+        .w-header .w-info .time {
+            color: #ff6b35;
+            font-size: 1.3em;
+            font-weight: 700;
+        }
+        
+        .w-purpose {
+            background: #f8fdf8;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border-left: 5px solid #28a745;
+        }
+        
+        .w-purpose strong {
+            color: #1e7e34;
+            font-size: 1.3em;
+        }
+        
+        .w-purpose p {
+            font-size: 1.2em;
+            line-height: 2;
+            margin-top: 10px;
+            color: #2c3e50;
+        }
+        
+        .tip-box {
+            background: #fffbf0;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 20px;
+            border-left: 5px solid #ffa500;
+        }
+        
+        .tip-box .tip-title {
+            color: #ff8a3d;
+            font-size: 1.4em;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .tip-box ul {
+            margin-left: 20px;
+        }
+        
+        .tip-box li {
+            font-size: 1.15em;
+            line-height: 2;
+            margin-bottom: 10px;
+            color: #555;
+        }
+        
+        .warning-box {
+            background: #fff5f5;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 20px;
+            border-left: 5px solid #dc3545;
+        }
+        
+        .warning-box .warning-title {
+            color: #dc3545;
+            font-size: 1.4em;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .warning-box ul {
+            margin-left: 20px;
+        }
+        
+        .warning-box li {
+            font-size: 1.15em;
+            line-height: 2;
+            margin-bottom: 10px;
+            color: #555;
+        }
+        
+        .example-box {
+            background: #f0f9ff;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 20px;
+            border-left: 5px solid #0d6efd;
+        }
+        
+        .example-box .example-title {
+            color: #0d6efd;
+            font-size: 1.4em;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .example-box ul {
+            margin-left: 20px;
+        }
+        
+        .example-box li {
+            font-size: 1.15em;
+            line-height: 2;
+            margin-bottom: 10px;
+            color: #555;
+        }
+        
+        /* Work Section (Special) */
+        .work-highlight {
+            border: 5px solid #ffd700 !important;
+            box-shadow: 0 10px 35px rgba(255,215,0,0.3) !important;
+        }
+        
+        .work-highlight .w-header {
+            border-bottom-color: #ffd700;
+        }
+        
+        .work-highlight .w-header h3 {
+            color: #ff8a3d;
+        }
+        
+        .two-sentence-rule {
+            background: linear-gradient(135deg, #fff9f0 0%, #ffe8d6 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 25px 0;
+            border: 3px solid #ff8a3d;
+        }
+        
+        .two-sentence-rule h4 {
+            color: #ff6b35;
+            font-size: 1.6em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .two-sentence-rule .examples {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+        
+        .two-sentence-rule .example-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #28a745;
+        }
+        
+        .two-sentence-rule .example-item::before {
+            content: "✅ ";
+            color: #28a745;
+            font-size: 1.3em;
+        }
+        
+        /* VIP Response */
+        .vip-section {
+            background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+        }
+        
+        .vip-card {
+            background: white;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 30px;
+        }
+        
+        .vip-card h3 {
+            color: #9c27b0;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        
+        .vip-card ul {
+            margin-left: 20px;
+        }
+        
+        .vip-card li {
+            font-size: 1.2em;
+            line-height: 2;
+            margin-bottom: 12px;
+            color: #555;
+        }
+        
+        /* Checklist */
+        .checklist-section {
+            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+        }
+        
+        .checklist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .checklist-card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            border-top: 6px solid #28a745;
+        }
+        
+        .checklist-card h3 {
+            color: #1e7e34;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+        
+        .checklist-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .checklist-card li {
+            padding: 10px 0;
+            font-size: 1.1em;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .checklist-card li::before {
+            content: "☐ ";
+            color: #28a745;
+            font-size: 1.3em;
+            margin-right: 10px;
+        }
+        
+        /* Downloads */
+        .downloads {
+            background: linear-gradient(135deg, #fff8dc 0%, #faebd7 100%);
+        }
+        
+        .download-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 900px;
+            margin: 50px auto 0;
+        }
+        
+        .download-card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            border-top: 6px solid #ffa500;
+            transition: all 0.3s;
+        }
+        
+        .download-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .download-card .icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .download-card h3 {
+            color: #ff8a3d;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+        
+        .download-card p {
+            color: #555;
+            font-size: 1.1em;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: linear-gradient(135deg, #ff8a3d 0%, #ff6b35 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1em;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2em;
+            }
+            
+            .section-title {
+                font-size: 2em;
+            }
+            
+            .w-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .checklist-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero -->
+    <div class="hero">
+        <div class="container">
+            <h1>🔒 목자를 위한<br>목장모임 인도 가이드</h1>
+            <p class="subtitle">5W로 배우는 목장모임 리더십</p>
+            <div class="lock-notice">
+                🔐 목자 전용 페이지입니다
+            </div>
+        </div>
+    </div>
+
+    <!-- Key Principles -->
+    <section class="principles">
+        <div class="container">
+            <h2 class="section-title">목장모임 인도의 핵심 원칙</h2>
+            
+            <div class="principle-box">
+                <h3>1. 절대 가르치지 말고, 인도하라</h3>
+                <p>목자는 선생님이 아니라 동행자입니다. 답을 주는 것이 아니라 함께 찾아가는 것입니다.</p>
+            </div>
+            
+            <div class="principle-box">
+                <h3>2. 반응하고 반영하라 (React & Reflect)</h3>
+                <p>목원의 나눔에 판단하거나 평가하지 말고, 들은 것을 반영해주고 공감해주세요.</p>
+            </div>
+            
+            <div class="principle-box">
+                <h3>3. 목자가 먼저 투명하게 자신을 노출하라</h3>
+                <p>목원들에게 솔직하라고 요구하기 전에, 목자가 먼저 자신의 약함과 실패를 나누세요.</p>
+            </div>
+            
+            <div class="principle-box">
+                <h3>4. 최대한 말을 적게 하라 (두 문장 원칙)</h3>
+                <p>목자가 말을 많이 하면 목원들이 말할 기회를 잃습니다. 두 문장 이내로 반응하세요.</p>
+            </div>
+            
+            <div class="principle-box">
+                <h3>5. 20분 엄수 (말씀나눔)</h3>
+                <p>말씀나눔이 20분을 넘어가면 성경공부가 되고, 삶나눔 시간이 줄어듭니다.</p>
+            </div>
+            
+            <div class="principle-box">
+                <h3>6. VIP가 왔을 때는 모든 것을 절반으로</h3>
+                <p>시간도 절반, 순서도 유연하게. VIP의 편안함이 최우선입니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5W Guide -->
+    <section class="w-guide">
+        <div class="container">
+            <h2 class="section-title">5W 단계별 인도 가이드</h2>
+            
+            <!-- Welcome -->
+            <div class="w-section">
+                <div class="w-header">
+                    <span class="emoji">🤗</span>
+                    <div class="w-info">
+                        <h3>1. Welcome (환영)</h3>
+                        <span class="time">⏰ 30-60분</span>
+                    </div>
+                </div>
+                
+                <div class="w-purpose">
+                    <strong>목적:</strong>
+                    <p>성찬의 의미로 함께 식사하며 편안한 분위기를 만듭니다.</p>
+                </div>
+                
+                <div class="tip-box">
+                    <div class="tip-title">💡 인도 팁</div>
+                    <ul>
+                        <li>목자/목녀가 문 앞에서 직접 맞이하기</li>
+                        <li>각 가정이 한 접시씩 준비 (부담 줄이기)</li>
+                        <li>음식 가짓수 3-4개로 제한 (준비 부담 X)</li>
+                        <li>설거지는 형제들이 담당 (섬김의 본)</li>
+                        <li>VIP가 있거나 특별한 날만 풍성하게</li>
+                    </ul>
+                </div>
+                
+                <div class="warning-box">
+                    <div class="warning-title">⚠️ 주의사항</div>
+                    <ul>
+                        <li>음식에만 집중하지 않기 (대화가 중요)</li>
+                        <li>음식으로 경쟁하지 않기</li>
+                        <li>시간 관리 - 너무 오래 먹지 않기</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Worship -->
+            <div class="w-section">
+                <div class="w-header">
+                    <span class="emoji">🎵</span>
+                    <div class="w-info">
+                        <h3>2. Worship (예배)</h3>
+                        <span class="time">⏰ 25분</span>
+                    </div>
+                </div>
+                
+                <div class="w-purpose">
+                    <strong>목적:</strong>
+                    <p>하나님께 집중하고 마음을 여는 시간입니다.</p>
+                </div>
+                
+                <div class="tip-box">
+                    <div class="tip-title">💡 인도 팁</div>
+                    <ul>
+                        <li>찬송가든 찬양이든 목장 분위기에 맞게 자유롭게</li>
+                        <li>새신자 중 음악적 소양 있는 분께 맡기기 (사역 참여 기회)</li>
+                        <li>곡 선정 이유를 간증하면 더 은혜로움</li>
+                        <li>25분 엄수 (너무 길면 지루함)</li>
+                    </ul>
+                </div>
+                
+                <div class="example-box">
+                    <div class="example-title">📝 찬양 인도 멘트 예시</div>
+                    <ul>
+                        <li>"오늘은 이 찬양을 준비했는데요, 이번 주 힘들 때 이 가사가 큰 위로가 됐어요."</li>
+                        <li>"다 함께 일어나서 찬양하시죠. 박수로 하나님께 영광 돌립시다!"</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Word -->
+            <div class="w-section">
+                <div class="w-header">
+                    <span class="emoji">📖</span>
+                    <div class="w-info">
+                        <h3>3. Word (말씀)</h3>
+                        <span class="time">⏰ 20분 (절대 엄수!)</span>
+                    </div>
+                </div>
+                
+                <div class="w-purpose">
+                    <strong>목적:</strong>
+                    <p>주일 설교를 삶과 연결합니다. 성경공부가 아닙니다!</p>
+                </div>
+                
+                <div class="tip-box">
+                    <div class="tip-title">💡 인도 팁</div>
+                    <ul>
+                        <li>"설교 들으며 은혜받은 것 한 가지씩만 나눠주세요" (3-4명)</li>
+                        <li>설교요약 담당자 발표 (처음 6개월은 목자)</li>
+                        <li>토론 시작되면 즉시 차단</li>
+                        <li>정확히 20분에 마무리</li>
+                    </ul>
+                </div>
+                
+                <div class="warning-box">
+                    <div class="warning-title">⚠️ 절대 하지 말 것</div>
+                    <ul>
+                        <li>성경공부처럼 깊이 파고들기</li>
+                        <li>"그게 무슨 뜻일까요?" 식의 질문</li>
+                        <li>신학적 토론 허용</li>
+                        <li>20분 넘기기 (삶나눔 시간 침범)</li>
+                    </ul>
+                </div>
+                
+                <div class="example-box">
+                    <div class="example-title">📝 인도 멘트 예시</div>
+                    <ul>
+                        <li>"이번 주 설교 중에 특별히 마음에 와닿은 부분 있으시면 한 가지씩만 나눠주세요."</li>
+                        <li>"은혜로운 나눔 감사합니다. 시간 관계상 여기서 말씀나눔 마치고 삶나눔으로 넘어가겠습니다."</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Work (삶나눔) - HIGHLIGHT -->
+            <div class="w-section work-highlight">
+                <div class="w-header">
+                    <span class="emoji">💬</span>
+                    <div class="w-info">
+                        <h3>4. Work (삶나눔) ⭐ 핵심!</h3>
+                        <span class="time">⏰ 30분-1시간</span>
+                    </div>
+                </div>
+                
+                <div class="w-purpose">
+                    <strong>목적:</strong>
+                    <p>서로의 삶을 솔직하게 나누고 치유받습니다. 목장모임의 하이라이트입니다.</p>
+                </div>
+                
+                <div class="two-sentence-rule">
+                    <h4>🎯 두 문장 원칙 (절대 준수!)</h4>
+                    <p style="text-align: center; font-size: 1.2em; margin-bottom: 20px; color: #ff6b35;">
+                        목자는 반응할 때 <strong>두 문장 이내</strong>로만 말하세요
+                    </p>
+                    <div class="examples">
+                        <div class="example-item">
+                            "은혜로운 말씀 감사합니다. 다음 분 기대가 됩니다."
+                        </div>
+                        <div class="example-item">
+                            "힘드신 것을 잘 극복하셨네요. 김 형제님 말씀하시죠."
+                        </div>
+                        <div class="example-item">
+                            "저에게 엄청난 감격입니다. 다음에 누가 말씀하실까요?"
+                        </div>
+                        <div class="example-item">
+                            "참 좋았는데 조금 긍정적이면 더 좋겠습니다. 앞으로 기대가 됩니다."
+                        </div>
+                        <div class="example-item">
+                            "조금 길었지만 은혜로웠습니다. 다음 분은 약간 짧게 해주시겠죠."
+                        </div>
+                        <div class="example-item">
+                            "매우 힘든 상황인데 같이 기도하겠습니다. 주님의 위로를 기도합니다."
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tip-box">
+                    <div class="tip-title">💡 삶나눔 시작 방법</div>
+                    <ul>
+                        <li><strong>"지난주에 감사했던 일을 나눠주실래요?"</strong> - 이 질문으로 시작!</li>
+                        <li>"감사"로 시작하면 세상적 이야기로 흐르는 것 방지</li>
+                        <li>첫 모임: 부담 없는 질문 (초등학교 때 추억 등)</li>
+                        <li>목자가 먼저 자신을 노출 (솔선수범)</li>
+                    </ul>
+                </div>
+                
+                <div class="warning-box">
+                    <div class="warning-title">⚠️ 절대 하지 말 것</div>
+                    <ul>
+                        <li><strong>가르치기</strong> - 목자는 선생님이 아닙니다</li>
+                        <li><strong>조언하기</strong> - "이렇게 하세요" (X)</li>
+                        <li><strong>성경 구절만 인용</strong> - 자신의 경험을 말하세요</li>
+                        <li><strong>말 끊기</strong> - 끝까지 들어주기</li>
+                        <li><strong>비교하기</strong> - "저는 그럴 때..." (X)</li>
+                        <li><strong>해결책 제시</strong> - 함께 고민하는 것만으로 충분</li>
+                    </ul>
+                </div>
+                
+                <div class="example-box">
+                    <div class="example-title">📝 좋은 반응 vs 나쁜 반응</div>
+                    <ul>
+                        <li>❌ "그건 이렇게 하면 돼요. 제가 경험해봤는데..."</li>
+                        <li>✅ "정말 힘드셨겠어요. 같이 기도하겠습니다."</li>
+                        <li>❌ "성경에 보면 이런 구절이 있잖아요..."</li>
+                        <li>✅ "저도 비슷한 경험이 있었는데, 그때 기도가 큰 힘이 됐어요."</li>
+                        <li>❌ "그런 생각은 잘못된 거예요."</li>
+                        <li>✅ "그런 마음 충분히 이해됩니다."</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-box" style="background: #fff0f0; border-left-color: #dc3545;">
+                    <div class="tip-title" style="color: #dc3545;">🔐 비밀 엄수 원칙</div>
+                    <ul>
+                        <li>나눔 내용은 절대 외부로 나가지 않음을 수시로 주지</li>
+                        <li>기도 제목도 목장 안에서만</li>
+                        <li>목자가 먼저 비밀을 지키는 모범 보이기</li>
+                        <li>VIP 참석 시 더욱 주의</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-box">
+                    <div class="tip-title">💡 나눔이 잘 안 될 때</div>
+                    <ul>
+                        <li>"기도 제목이 있으신가요?" 물어보기</li>
+                        <li>기도 제목 말하다 보면 자연스럽게 삶 나눔으로</li>
+                        <li>침묵도 괜찮음 - 억지로 채우지 말기</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Witness -->
+            <div class="w-section">
+                <div class="w-header">
+                    <span class="emoji">🌍</span>
+                    <div class="w-info">
+                        <h3>5. Witness (선교/전도)</h3>
+                        <span class="time">⏰ 5-10분</span>
+                    </div>
+                </div>
+                
+                <div class="w-purpose">
+                    <strong>목적:</strong>
+                    <p>시선을 세상으로 향하며 마무리합니다. 내부만 보지 않습니다.</p>
+                </div>
+                
+                <div class="tip-box">
+                    <div class="tip-title">💡 인도 팁</div>
+                    <ul>
+                        <li>선교사 편지 읽기</li>
+                        <li>전도 대상자(생명의 씨앗) 5명을 위해 기도</li>
+                        <li>선교 헌금</li>
+                        <li>다음 주 VIP 초대 계획</li>
+                    </ul>
+                </div>
+                
+                <div class="warning-box">
+                    <div class="warning-title">⚠️ 주의사항</div>
+                    <ul>
+                        <li>이 시간 생략하면 목장이 끼리끼리 모임으로 전락</li>
+                        <li>반드시 세상을 향한 시선으로 마무리</li>
+                        <li>나눔 후 친교로 가지 말고 여기서 끝내기</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIP Response -->
+    <section class="vip-section">
+        <div class="container">
+            <h2 class="section-title">VIP 대응 가이드</h2>
+            
+            <div class="vip-card">
+                <h3>VIP가 처음 왔을 때</h3>
+                <ul>
+                    <li><strong>모든 시간을 절반으로</strong> - 2시간 → 1-1.5시간</li>
+                    <li><strong>찬양:</strong> 1-2곡만, 잘 아는 곡으로</li>
+                    <li><strong>말씀나눔:</strong> 생략하거나 매우 짧게</li>
+                    <li><strong>삶나눔:</strong> 모두 나누지 말고 꼭 나누고 싶은 분만</li>
+                    <li><strong>기도:</strong> VIP를 소중히 여기는 내용으로 간단히</li>
+                </ul>
+            </div>
+            
+            <div class="vip-card">
+                <h3>VIP와 대화 시</h3>
+                <ul>
+                    <li><strong>억지로 나누도록 하지 않기</strong></li>
+                    <li><strong>종교 용어 최소화</strong> (은혜, 축복 등)</li>
+                    <li><strong>편안한 분위기 최우선</strong></li>
+                    <li><strong>선입견 깨기</strong> - "생각보다 편하죠?"</li>
+                </ul>
+            </div>
+            
+            <div class="vip-card">
+                <h3>모임 후 필수 사항</h3>
+                <ul>
+                    <li><strong>집까지 가는 차편 확인</strong></li>
+                    <li><strong>참석 소감 자연스럽게 물어보기</strong></li>
+                    <li><strong>주중에 목자나 초대자가 연락</strong></li>
+                    <li><strong>설교 요약 문자 발송</strong></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checklist -->
+    <section class="checklist-section">
+        <div class="container">
+            <h2 class="section-title">목장모임 체크리스트</h2>
+            
+            <div class="checklist-grid">
+                <div class="checklist-card">
+                    <h3>📋 모임 전 (목자)</h3>
+                    <ul>
+                        <li>기도 (30분 이상)</li>
+                        <li>집 정리/청소</li>
+                        <li>음식 준비</li>
+                        <li>나눔지 출력</li>
+                        <li>목원들 안부 연락</li>
+                        <li>VIP 참석 여부 확인</li>
+                    </ul>
+                </div>
+                
+                <div class="checklist-card">
+                    <h3>⏰ 시간 관리</h3>
+                    <ul>
+                        <li>환영/식사: 30-60분</li>
+                        <li>찬양: 25분</li>
+                        <li>광고: 3-5분</li>
+                        <li>말씀: 20분 (엄수!)</li>
+                        <li>삶나눔: 30분-1시간</li>
+                        <li>기도: 10-15분</li>
+                        <li>선교: 5-10분</li>
+                    </ul>
+                </div>
+                
+                <div class="checklist-card">
+                    <h3>💬 삶나눔 시</h3>
+                    <ul>
+                        <li>두 문장 원칙 준수</li>
+                        <li>가르치지 않기</li>
+                        <li>먼저 자신 노출</li>
+                        <li>비밀 엄수</li>
+                        <li>경청하기</li>
+                        <li>공감하기</li>
+                    </ul>
+                </div>
+                
+                <div class="checklist-card">
+                    <h3>🎯 모임 후</h3>
+                    <ul>
+                        <li>VIP 후속 연락</li>
+                        <li>기도 제목 정리</li>
+                        <li>다음 주 준비</li>
+                        <li>목원 심방 계획</li>
+                        <li>초원지기에게 보고</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloads -->
+    <section class="downloads">
+        <div class="container">
+            <h2 class="section-title">목자 자료실</h2>
+            
+            <div class="download-grid">
+                <div class="download-card">
+                    <span class="icon">📖</span>
+                    <h3>목장모임 순서와 원칙</h3>
+                    <p>상세한 목장모임 가이드 전문입니다.</p>
+                    <a href="#" class="download-btn">다운로드</a>
+                </div>
+                
+                <div class="download-card">
+                    <span class="icon">📝</span>
+                    <h3>목자 지침서</h3>
+                    <p>목자로서 알아야 할 모든 것이 담겨있습니다.</p>
+                    <a href="#" class="download-btn">다운로드</a>
+                </div>
+                
+                <div class="download-card">
+                    <span class="icon">🎓</span>
+                    <h3>목자 멘토링 자료</h3>
+                    <p>목자 성장을 위한 멘토링 컨텐츠입니다.</p>
+                    <a href="#" class="download-btn">다운로드</a>
+                </div>
+                
+                <div class="download-card">
+                    <span class="icon">💻</span>
+                    <h3>온라인 목장모임 가이드</h3>
+                    <p>온라인으로 진행할 때 필요한 가이드입니다.</p>
+                    <a href="#" class="download-btn">다운로드</a>
+                </div>
+                
+                <div class="download-card">
+                    <span class="icon">📄</span>
+                    <h3>목장 나눔지</h3>
+                    <p>매주 사용하는 나눔지를 다운받으세요.</p>
+                    <a href="http://www.ijiguchon.org/main.php?step1=2&sid=22" class="download-btn">다운로드</a>
+                </div>
+                
+                <div class="download-card">
+                    <span class="icon">✅</span>
+                    <h3>목자 체크리스트</h3>
+                    <p>매주 확인할 수 있는 체크리스트입니다.</p>
+                    <a href="#" class="download-btn">다운로드</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
